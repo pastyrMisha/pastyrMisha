@@ -3,7 +3,7 @@
 Mikhail Zvendinov!
 ==========================================================================================================================================
 
-<img src="https://zvendinov.ru/assets/image/my_photo.png" alt="Black and white portrait on a colored background." width="500">
+<img src="https://zvendinov.ru/assets/image/my_photo.jpeg" alt="Black and white portrait on a colored background." width="500">
 
 Full-stack developer
 --------------------
