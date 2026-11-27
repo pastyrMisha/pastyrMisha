@@ -3,11 +3,10 @@
 Mikhail Zvendinov!
 ==========================================================================================================================================
 
-<img src="https://zvendinov.ru/my_photo.jpg" alt="Black and white portrait on a colored background." width="500">
+<img src="https://zvendinov.ru/avatar_m.png" alt="Black and white portrait on a colored background." width="500">
 
 Full-stack developer
 --------------------
-You can find more information [about me](https://zvendinov.ru/) on my website.
 
 ### Backend and Database
 
